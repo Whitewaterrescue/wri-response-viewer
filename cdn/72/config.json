@@ -165,30 +165,8 @@
           "type": "WIDGET",
           "widgetId": "widget_283",
           "bbox": {
-            "left": "20.8%",
-            "right": "69.8%",
-            "top": "91.9%",
-            "bottom": "4%",
-            "width": "9.4%",
-            "height": "4.1%"
-          },
-          "setting": {
-            "autoProps": {
-              "right": true,
-              "left": false,
-              "top": true,
-              "bottom": false
-            },
-            "vCenter": false,
-            "hCenter": false
-          }
-        },
-        "6": {
-          "type": "WIDGET",
-          "widgetId": "widget_293",
-          "bbox": {
-            "left": "30.6%",
-            "right": "60%",
+            "left": "25.7%",
+            "right": "64.9%",
             "top": "91.9%",
             "bottom": "4%",
             "width": "9.4%",
@@ -209,8 +187,8 @@
           "type": "WIDGET",
           "widgetId": "widget_303",
           "bbox": {
-            "left": "50.2%",
-            "right": "40.4%",
+            "left": "45.3%",
+            "right": "45.3%",
             "top": "91.9%",
             "bottom": "4%",
             "width": "9.4%",
@@ -231,8 +209,8 @@
           "type": "WIDGET",
           "widgetId": "widget_304",
           "bbox": {
-            "left": "60%",
-            "right": "30.6%",
+            "left": "55.1%",
+            "right": "35.5%",
             "top": "91.9%",
             "bottom": "4%",
             "width": "9.4%",
@@ -253,8 +231,8 @@
           "type": "WIDGET",
           "widgetId": "widget_314",
           "bbox": {
-            "left": "40.4%",
-            "right": "50.2%",
+            "left": "35.5%",
+            "right": "55.1%",
             "top": "91.9%",
             "bottom": "4%",
             "width": "9.4%",
@@ -275,8 +253,8 @@
           "type": "WIDGET",
           "widgetId": "widget_315",
           "bbox": {
-            "left": "69.8%",
-            "right": "20.8%",
+            "left": "64.9%",
+            "right": "25.7%",
             "top": "91.9%",
             "bottom": "4%",
             "width": "9.4%",
@@ -300,7 +278,6 @@
         "1",
         "4",
         "5",
-        "6",
         "7",
         "8",
         "9",
@@ -22854,55 +22831,6 @@
         "enableLabel": false
       },
       "id": "widget_292",
-      "useDataSources": []
-    },
-    "widget_293": {
-      "uri": "widgets/common/button/",
-      "version": "1.20.0",
-      "label": "Resource Manager",
-      "config": {
-        "functionConfig": {
-          "text": "Resource Manager",
-          "textExpression": null,
-          "linkParam": {
-            "linkType": "WEB_ADDRESS",
-            "openType": "_blank",
-            "value": "https://whitewaterrescue.github.io/wri-field-app/apps/?app=rm&role=wri_icp",
-            "expression": null
-          }
-        },
-        "styleConfig": {
-          "themeStyle": {
-            "quickStyleType": "danger"
-          },
-          "useCustom": true,
-          "customStyle": {
-            "hover": {
-              "enableDynamicStyle": false,
-              "text": {
-                "color": "#c85716",
-                "size": "12px"
-              },
-              "background": {
-                "color": "#050505",
-                "fillType": "fill"
-              }
-            },
-            "regular": {
-              "enableDynamicStyle": false,
-              "text": {
-                "color": "var(--dark)",
-                "size": "12px"
-              },
-              "background": {
-                "color": "#c85716",
-                "fillType": "fill"
-              }
-            }
-          }
-        }
-      },
-      "id": "widget_293",
       "useDataSources": []
     },
     "widget_303": {
