@@ -12094,6 +12094,39 @@
     "group": 7
   },
   {
+    "name": "frp-drill-tracker",
+    "manifest": {
+      "name": "frp-drill-tracker",
+      "label": "FRP Drill Credit Tracker",
+      "type": "widget",
+      "version": "1.0.0",
+      "exbVersion": "1.20.0",
+      "author": "Whitewater Rescue Institute",
+      "description": "Read-only drill credit status for facility response plans under PREP 2016.1: every facility at a glance, and for one facility the triennial cycle timeline, annual requirements, core components, equipment types and the exercises on file. Opens on the facility selected in the app's FRP Facilities layer.",
+      "copyright": "WRI",
+      "license": "",
+      "properties": {
+        "hasSettingPage": false
+      },
+      "dependency": [
+        "jimu-arcgis"
+      ],
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 1000,
+        "height": 700
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/frp-drill-tracker/",
+    "icon": "widgets/frp-drill-tracker/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
     "name": "google-directions",
     "manifest": {
       "name": "google-directions",
